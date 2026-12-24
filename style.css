@@ -7,7 +7,7 @@ html, body {
 }
 
 .box {
-  width: 60%;
+  width: 100%;
   position: absolute;
   margin-top: 0;
   overflow: auto;
